@@ -1,0 +1,10 @@
+kennzeichen;fin;marke_typ;erstzulassung;zulassungsbesitzer;zulassungsbesitzer_adresse;kraftstoff;quelle
+W-TEST1A;TESTFIN0000000001;Skoda Octavia Combi;14.09.2024;Leasing A Fahrzeugvermietung GmbH (fiktiv);Leasingweg 1, 1010 Wien;Diesel;Scan Zulassungsschein
+W-TEST2B;TESTFIN0000000002;VW Passat Variant;03.05.2023;Beispiel Bau GmbH;Baustraße 5, 1100 Wien;Diesel;Scan Zulassungsschein
+G-TEST3C;TESTFIN0000000003;Skoda Kodiaq;20.02.2025;Leasing A Fahrzeugvermietung GmbH (fiktiv);Leasingweg 1, 1010 Wien;Benzin;Scan Zulassungsschein
+W-TEST5E;TESTFIN0000000005;Audi A4 Avant;11.01.2024;Leasing C Mobil GmbH (fiktiv);Musterring 3, 1030 Wien;Diesel;Kundenliste
+MD-TEST6F;TESTFIN0000000006;Skoda Superb;27.02.2024;Leasing A Fahrzeugvermietung GmbH (fiktiv);Leasingweg 1, 1010 Wien;Hybrid;Scan Zulassungsschein
+W-TEST7G;TESTFIN0000000007;Ford Transit;12.2020;Beispiel Bau GmbH;Baustraße 5, 1100 Wien;Diesel;Kundenliste
+G-TEST8H;TESTFIN000000008;Toyota Corolla;31.05.2025;Muster Pflege GmbH;Pflegeplatz 2, 8020 Graz;Hybrid;Kundenliste
+W-TEST1A;TESTFIN0000000001;Skoda Octavia;14.09.2024;Leasing A (fiktiv);;Diesel;Kundenliste
+L-TEST10J;TESTFIN0000000010;Renault Kangoo;;Leasing C Mobil GmbH (fiktiv);Musterring 3, 1030 Wien;Elektro;Kundenliste

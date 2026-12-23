@@ -1,0 +1,12 @@
+kontakt_id;name;rolle;kunde;vorgesetzt_von;email;telefon;bevorzugter_kanal;status;notiz
+K01;Anna Beispiel;Fahrerin;Beispiel Bau GmbH;K10;anna.beispiel@beispielbau.example.com;+43 660 0000001;Mail;aktiv;
+K02;Bernd Test;Fahrer;Beispiel Bau GmbH;K10;bernd.test@beispielbau.example.com;+43 660 0000002;Mail;ausgeschieden 31.10.2026;Fahrzeug seither "bei der Teamleitung"
+K03;Clara Muster;Fahrerin;Beispiel Bau GmbH;K10;;+43 660 0000003;Telefon;aktiv;in Karenz bis 03/2027 laut HR-Info des Kunden
+K04;David Probe;Fahrer;Beispiel Bau GmbH;K10;david.probe@beispielbau.example.com;+43 660 0000004;Mail;aktiv;
+K05;Eva Platzhalter;Teamleiterin Pflege Graz;Muster Pflege GmbH;;eva.platzhalter@musterpflege.example.com;+43 660 0000005;Mail;aktiv;verantwortlich für Poolfahrzeuge Graz
+K06;Felix Dummy;Fahrer;Muster Pflege GmbH;K11;felix.dummy@musterpflege.example.com;+43 660 0000006;WhatsApp;aktiv;Schichtdienst
+K07;Gerda Fiktiv;Fuhrpark-Ansprechperson;Beispiel Bau GmbH;;fuhrpark@beispielbau.example.com;+43 660 0000007;Mail;aktiv;Transporter wird von wechselnden Mitarbeitenden gefahren
+K08;Hans Demo;Fahrer;Muster Pflege GmbH;K05;;+43 660 0000008;Telefon;aktiv;"liest Mails selten, lieber anrufen"
+K09;Ines Exempel;Fahrerin;Muster Pflege GmbH;K11;ines.exempel@musterpflege.example.com;+43 660 0000009;Mail;aktiv;
+K10;Jakob Vorlage;Teamleiter Bau Wien;Beispiel Bau GmbH;;jakob.vorlage@beispielbau.example.com;+43 660 0000010;Mail;aktiv;möchte über alle Werkstatttermine seines Teams informiert sein
+K11;Klara Sample;Teamleiterin Pflege Linz;Muster Pflege GmbH;;klara.sample@musterpflege.example.com;+43 660 0000011;Mail;aktiv;

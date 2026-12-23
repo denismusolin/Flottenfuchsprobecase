@@ -1,0 +1,54 @@
+{
+  "_hinweis": "Alles, was ein Mensch in den Quelldaten ausgelegt hat, steht hier statt im Code. 'zitat' muss wörtlich in der Quelle stehen, sonst bricht der Import ab: Dann hat sich die Quelle geändert und die Auslegung muss neu geprüft werden.",
+  "stichtag": "2026-11-30",
+  "regionen": { "Wien und Umgebung": ["1", "23"], "Graz": ["80"], "Linz": ["40"] },
+
+  "leistungstexte": {
+    "Leasing A": {
+      "Wartung und Verschleiß": "SERVICE",
+      "Reifen inkl. Einlagerung": "REIFEN",
+      "§57a": "PICKERL",
+      "Glas": "GLAS",
+      "Ersatzwagen": "ERSATZWAGEN"
+    },
+    "Leasing B": { "SRV": "SERVICE", "TYR": "REIFEN", "57A": "PICKERL", "GLS": "GLAS", "REPL": "ERSATZWAGEN", "BRK": null },
+    "Leasing C": {
+      "Service & Wartung lt. Herstellervorgaben": "SERVICE",
+      "Saisonreifenwechsel": "REIFEN",
+      "Glasreparatur": "GLAS"
+    }
+  },
+  "keine_leistung": ["keine Serviceleistungen", "-", "ohne Dienstleistungen"],
+
+  "werkstatt_zusammenfuehren": [
+    {
+      "behalten": "W02", "aufloesen": "W08",
+      "begruendung": "Gleiche Adresse (Beispielgasse 3, 1210 Wien) und gleiche Telefonnummer, nur die Schreibweise des Namens unterscheidet sich.",
+      "bevorzugte_email": "werkstatt@beispielmayr.example.com"
+    }
+  ],
+  "werkstatt_alias": [],
+
+  "leasing_c_freigaben": {
+    "datei": "freigaben_leasing_c_mail.txt",
+    "stand": "2026-03-12",
+    "eintraege": [
+      { "werkstaetten": ["W01", "W06"], "leistungen": ["SERVICE", "PICKERL"], "bis": null, "zitat": "Autohaus Musterhofer (Wien 10 und Mödling): alle Wartungsarbeiten inkl. Pickerl." },
+      { "werkstaetten": ["W03"], "leistungen": ["REIFEN"], "bis": null, "zitat": "Reifenpartner: Testner, Wien 23" },
+      { "werkstaetten": ["W04"], "leistungen": ["SERVICE", "PICKERL"], "bis": null, "zitat": "Fiktiva in Graz: nur Pickerl und Service, Marke egal" },
+      { "werkstaetten": ["W07"], "leistungen": ["SERVICE", "PICKERL"], "bis": "2026-12-31", "zitat": "Platzhalter in Linz: bis Jahresende 2026, danach in Prüfung", "sicherheit": "vermutet", "hinweis": "Die Mail nennt für Platzhalter keine Leistungen. Angenommen: Service und Pickerl, da Reifen nur über Testner laufen." }
+    ],
+    "sonderregeln": [
+      { "typ": "NUR_HOTLINE", "serviceart": "GLAS", "betrag": null, "text": "Glasschäden nur über die Hotline 0800 000 000 melden, nie direkt an eine Werkstatt.", "zitat": "bitte immer über unsere Hotline 0800 000 000 einmelden, nicht direkt an eine Werkstatt" },
+      { "typ": "KV_AB", "serviceart": "SERVICE", "betrag": 600, "text": "Service über 600 € netto erst nach Freigabe eines Kostenvoranschlags durch Leasing C.", "zitat": "Service-Arbeiten über 600 Euro netto nur nach Freigabe eines Kostenvoranschlags durch uns." }
+    ]
+  },
+
+  "kontakte": {
+    "K02": { "verfuegbar": false, "grund_intern": "ausgeschieden am 31.10.2026", "zitat": "ausgeschieden 31.10.2026" },
+    "K03": { "verfuegbar": false, "grund_intern": "in Karenz bis 03/2027", "zitat": "in Karenz bis 03/2027 laut HR-Info des Kunden" },
+    "K05": { "pool_ort": "Graz", "zitat": "verantwortlich für Poolfahrzeuge Graz" }
+  },
+
+  "nutzfahrzeuge": ["Transit"]
+}

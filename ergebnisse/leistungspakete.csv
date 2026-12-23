@@ -1,0 +1,46 @@
+﻿leasinggeber;paket_code;paket_name;stand;originaltext;serviceart;enthalten;grundlage
+Leasing A;A-FS;Full Service;01/2026;Wartung und Verschleiß, Reifen inkl. Einlagerung, §57a, Glas, Ersatzwagen;ERSATZWAGEN;ja;„Ersatzwagen“
+Leasing A;A-FS;Full Service;01/2026;Wartung und Verschleiß, Reifen inkl. Einlagerung, §57a, Glas, Ersatzwagen;GLAS;ja;„Glas“
+Leasing A;A-FS;Full Service;01/2026;Wartung und Verschleiß, Reifen inkl. Einlagerung, §57a, Glas, Ersatzwagen;PICKERL;ja;„§57a“
+Leasing A;A-FS;Full Service;01/2026;Wartung und Verschleiß, Reifen inkl. Einlagerung, §57a, Glas, Ersatzwagen;REIFEN;ja;„Reifen inkl. Einlagerung“
+Leasing A;A-FS;Full Service;01/2026;Wartung und Verschleiß, Reifen inkl. Einlagerung, §57a, Glas, Ersatzwagen;SERVICE;ja;„Wartung und Verschleiß“
+Leasing A;A-WOR;Wartung ohne Reifen;01/2026;Wartung und Verschleiß, §57a;ERSATZWAGEN;nein;
+Leasing A;A-WOR;Wartung ohne Reifen;01/2026;Wartung und Verschleiß, §57a;GLAS;nein;
+Leasing A;A-WOR;Wartung ohne Reifen;01/2026;Wartung und Verschleiß, §57a;PICKERL;ja;„§57a“
+Leasing A;A-WOR;Wartung ohne Reifen;01/2026;Wartung und Verschleiß, §57a;REIFEN;nein;
+Leasing A;A-WOR;Wartung ohne Reifen;01/2026;Wartung und Verschleiß, §57a;SERVICE;ja;„Wartung und Verschleiß“
+Leasing A;A-BASIS;Basis;01/2026;keine Serviceleistungen;ERSATZWAGEN;nein;
+Leasing A;A-BASIS;Basis;01/2026;keine Serviceleistungen;GLAS;nein;
+Leasing A;A-BASIS;Basis;01/2026;keine Serviceleistungen;PICKERL;nein;
+Leasing A;A-BASIS;Basis;01/2026;keine Serviceleistungen;REIFEN;nein;
+Leasing A;A-BASIS;Basis;01/2026;keine Serviceleistungen;SERVICE;nein;
+Leasing B;B-ALLIN;All-in;2026-02;SRV, TYR, 57A, GLS, REPL;ERSATZWAGEN;ja;„REPL“
+Leasing B;B-ALLIN;All-in;2026-02;SRV, TYR, 57A, GLS, REPL;GLAS;ja;„GLS“
+Leasing B;B-ALLIN;All-in;2026-02;SRV, TYR, 57A, GLS, REPL;PICKERL;ja;„57A“
+Leasing B;B-ALLIN;All-in;2026-02;SRV, TYR, 57A, GLS, REPL;REIFEN;ja;„TYR“
+Leasing B;B-ALLIN;All-in;2026-02;SRV, TYR, 57A, GLS, REPL;SERVICE;ja;„SRV“
+Leasing B;B-MAINT;Maintenance;2026-02;SRV, 57A;ERSATZWAGEN;nein;
+Leasing B;B-MAINT;Maintenance;2026-02;SRV, 57A;GLAS;nein;
+Leasing B;B-MAINT;Maintenance;2026-02;SRV, 57A;PICKERL;ja;„57A“
+Leasing B;B-MAINT;Maintenance;2026-02;SRV, 57A;REIFEN;nein;
+Leasing B;B-MAINT;Maintenance;2026-02;SRV, 57A;SERVICE;ja;„SRV“
+Leasing B;B-NONE;Finance only;2026-02;-;ERSATZWAGEN;nein;
+Leasing B;B-NONE;Finance only;2026-02;-;GLAS;nein;
+Leasing B;B-NONE;Finance only;2026-02;-;PICKERL;nein;
+Leasing B;B-NONE;Finance only;2026-02;-;REIFEN;nein;
+Leasing B;B-NONE;Finance only;2026-02;-;SERVICE;nein;
+Leasing C;;Classic;;ohne Dienstleistungen;ERSATZWAGEN;nein;
+Leasing C;;Classic;;ohne Dienstleistungen;GLAS;nein;
+Leasing C;;Classic;;ohne Dienstleistungen;PICKERL;nein;
+Leasing C;;Classic;;ohne Dienstleistungen;REIFEN;nein;
+Leasing C;;Classic;;ohne Dienstleistungen;SERVICE;nein;
+Leasing C;;Komfort;;Service & Wartung lt. Herstellervorgaben (Pickerl: siehe AGB);ERSATZWAGEN;nein;
+Leasing C;;Komfort;;Service & Wartung lt. Herstellervorgaben (Pickerl: siehe AGB);GLAS;nein;
+Leasing C;;Komfort;;Service & Wartung lt. Herstellervorgaben (Pickerl: siehe AGB);PICKERL;unklar;Paket verweist auf die AGB, die uns nicht vorliegen.
+Leasing C;;Komfort;;Service & Wartung lt. Herstellervorgaben (Pickerl: siehe AGB);REIFEN;nein;
+Leasing C;;Komfort;;Service & Wartung lt. Herstellervorgaben (Pickerl: siehe AGB);SERVICE;ja;„Service & Wartung lt. Herstellervorgaben“
+Leasing C;;Komfort Plus;;wie Komfort, zusätzlich Saisonreifenwechsel und Glasreparatur;ERSATZWAGEN;nein;
+Leasing C;;Komfort Plus;;wie Komfort, zusätzlich Saisonreifenwechsel und Glasreparatur;GLAS;ja;„Glasreparatur“
+Leasing C;;Komfort Plus;;wie Komfort, zusätzlich Saisonreifenwechsel und Glasreparatur;PICKERL;unklar;Paket verweist auf die AGB, die uns nicht vorliegen.
+Leasing C;;Komfort Plus;;wie Komfort, zusätzlich Saisonreifenwechsel und Glasreparatur;REIFEN;ja;„Saisonreifenwechsel“
+Leasing C;;Komfort Plus;;wie Komfort, zusätzlich Saisonreifenwechsel und Glasreparatur;SERVICE;ja;„Service & Wartung lt. Herstellervorgaben“

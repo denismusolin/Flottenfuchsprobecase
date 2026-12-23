@@ -1,0 +1,11 @@
+Von: service@musterhofer.example.com
+An: service@flottenfuchs.example.com
+Datum: 10.12.2026 09:15
+Betreff: Terminänderung
+
+Guten Morgen,
+
+leider müssen wir den Termin am 15.12. auf Donnerstag, 17.12., 08:00 Uhr verschieben (Personalausfall). Frau Beispiel ist informiert.
+
+Mit freundlichen Grüßen
+Serviceannahme Autohaus Musterhofer

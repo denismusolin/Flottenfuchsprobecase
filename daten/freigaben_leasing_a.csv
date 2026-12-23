@@ -1,0 +1,9 @@
+Werkstatt;PLZ;Ort;Marken;Leistungen;Gültig bis
+AH Musterhofer;1100;Wien;VW, Skoda, Audi;Service, Pickerl, Reifen;31.12.2027
+Musterhofer Mödling;2340;Mödling;VW, Skoda;Service, Pickerl;31.12.2027
+KFZ Beispielmayr;1210;Wien;alle;Service, Pickerl;30.06.2026
+Reifen Testner;1230;Wien;alle;Reifen;
+Fiktiva Graz;8020;Graz;Skoda;Service, Pickerl, Reifen, Glas;31.12.2027
+Glas-Blitz;1110;Wien;alle;Glas;31.12.2027
+Autoservice Dummy;8051;Graz;alle;Pickerl;31.03.2027
+AH Musterhofer;1100;Wien;VW, Skoda;Service, Pickerl;31.12.2026

@@ -1,0 +1,10 @@
+werkstatt_id;name;strasse;plz;ort;email;telefon;marken;notiz
+W01;Autohaus Musterhofer GmbH;Musterstraße 12;1100;Wien;service@musterhofer.example.com;+43 1 0000101;VW, Skoda, Audi;
+W02;Kfz-Technik Beispielmayr;Beispielgasse 3;1210;Wien;office@beispielmayr.example.com;+43 1 0000102;alle;
+W03;Reifen Testner OG;Testweg 7;1230;Wien;reifen@testner.example.com;+43 1 0000103;alle;lagert Reifen für einige Kunden ein
+W04;Autohaus Fiktiva Graz;Fiktivplatz 1;8020;Graz;werkstatt@fiktiva-graz.example.com;+43 316 000104;Skoda;macht laut eigener Aussage auch Fremdmarken
+W05;Glas-Blitz Demo GmbH;Demostraße 44;1110;Wien;auftrag@glasblitz.example.com;+43 1 0000105;alle;
+W06;Autohaus Musterhofer – Filiale Mödling;Musterallee 2;2340;Mödling;moedling@musterhofer.example.com;+43 2236 000106;VW, Skoda;
+W07;Werkstatt Platzhalter KG;Platzhalterstraße 9;4020;Linz;termin@platzhalter.example.com;+43 732 000107;alle;
+W08;Beispielmayr KFZ-Technik e.U.;Beispielgasse 3;1210;Wien;werkstatt@beispielmayr.example.com;+43 1 0000102;;
+W09;Autoservice Dummy;Dummyweg 15;8051;Graz;;+43 316 000109;alle;keine Mailadresse bekannt, nur Telefon

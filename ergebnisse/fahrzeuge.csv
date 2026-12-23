@@ -1,0 +1,10 @@
+﻿fahrzeug_id;zusammengefuehrt_aus;kennzeichen;marke;modell;kunde;plz;ort;leasinggeber;vertrag;fahrer;km_stand;service_faellig;pickerl_faellig;fin;fin_gueltig;erstzulassung;zulassungsbesitzer;zulassung_quelle;standard_abrechnung;ausnahmen_abrechnung
+FZ01;FZ09;W-TEST1A;Skoda;Octavia Combi;Beispiel Bau GmbH;1100;Wien;Leasing A;LA-2024-0117;Anna Beispiel;58200;2026-12-15;2027-01;TESTFIN0000000001;ja;2024-09-14;Leasing A Fahrzeugvermietung GmbH (fiktiv);Scan Zulassungsschein;Leasing;
+FZ02;;W-TEST2B;VW;Passat Variant;Beispiel Bau GmbH;1100;Wien;Leasing B;LB-88812;Bernd Test;91050;2027-01-10;2027-09;TESTFIN0000000002;ja;2023-05-03;Beispiel Bau GmbH;Scan Zulassungsschein;Leasing;REIFEN: Leasing (Kundenliste)
+FZ03;;G-TEST3C;Skoda;Kodiaq;Muster Pflege GmbH;8020;Graz;Leasing A;LA-2025-0033;;23400;2027-03-31;2026-12;TESTFIN0000000003;ja;2025-02-20;Leasing A Fahrzeugvermietung GmbH (fiktiv);Scan Zulassungsschein;Leasing;PICKERL: über Flottenfuchs (ohne Quelle)
+FZ04;;L-TEST4D;VW;Caddy;Muster Pflege GmbH;4020;Linz;Leasing B;LB-90211;Felix Dummy;40110;2027-06-30;;;;;;;Leasing;REIFEN: Selbstzahler (Vertrag)
+FZ05;;W-TEST5E;Audi;A4 Avant;Beispiel Bau GmbH;1210;Wien;Leasing C;LC-4471;Clara Muster;72000;2027-01-20;2027-05;TESTFIN0000000005;ja;2024-01-11;Leasing C Mobil GmbH (fiktiv);Kundenliste;Leasing;GLAS: Leasing (Vertrag)
+FZ06;;MD-TEST6F;Skoda;Superb;Beispiel Bau GmbH;2340;Mödling;Leasing A;LA-2024-0190;David Probe;66300;;2027-02;TESTFIN0000000006;ja;2024-02-27;Leasing A Fahrzeugvermietung GmbH (fiktiv);Scan Zulassungsschein;Leasing;
+FZ07;;W-TEST7G;Ford;Transit;Beispiel Bau GmbH;1230;Wien;;;Gerda Fiktiv;130500;2026-12-01;2026-12;TESTFIN0000000007;ja;2020-12;Beispiel Bau GmbH;Kundenliste;über Flottenfuchs;SERVICE: Selbstzahler (Kundenliste)
+FZ08;;G-TEST8H;Toyota;Corolla;Muster Pflege GmbH;8051;Graz;Leasing B;LB-90377;Hans Demo;30900;2027-01-10;;TESTFIN000000008;nein;2025-05-31;Muster Pflege GmbH;Kundenliste;Leasing;SERVICE: über Flottenfuchs (Mail Kunde 05/2026)
+FZ10;;L-TEST10J;Renault;Kangoo;Muster Pflege GmbH;4020;Linz;Leasing C;LC-4502;Ines Exempel;48800;2027-02-28;2027-03;TESTFIN0000000010;ja;;Leasing C Mobil GmbH (fiktiv);Kundenliste;;

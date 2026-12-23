@@ -1,0 +1,35 @@
+﻿leasinggeber;werkstatt_id;werkstatt;plz;ort;serviceart;fremdcode;marken;gueltig_von;gueltig_bis;sicherheit;quelle;hinweis
+Leasing A;W01;Autohaus Musterhofer GmbH;1100;Wien;PICKERL;;VW, Skoda, Audi;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 2;
+Leasing A;W01;Autohaus Musterhofer GmbH;1100;Wien;REIFEN;;VW, Skoda, Audi;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 2;
+Leasing A;W01;Autohaus Musterhofer GmbH;1100;Wien;SERVICE;;VW, Skoda, Audi;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 2;
+Leasing A;W02;Kfz-Technik Beispielmayr;1210;Wien;PICKERL;;alle;;2026-06-30;gesichert;freigaben_leasing_a.csv, Zeile 4;
+Leasing A;W02;Kfz-Technik Beispielmayr;1210;Wien;SERVICE;;alle;;2026-06-30;gesichert;freigaben_leasing_a.csv, Zeile 4;
+Leasing A;W03;Reifen Testner OG;1230;Wien;REIFEN;;alle;;;vermutet;freigaben_leasing_a.csv, Zeile 5;Kein Ablaufdatum angegeben, als unbefristet angenommen.
+Leasing A;W04;Autohaus Fiktiva Graz;8020;Graz;GLAS;;Skoda;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 6;
+Leasing A;W04;Autohaus Fiktiva Graz;8020;Graz;PICKERL;;Skoda;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 6;
+Leasing A;W04;Autohaus Fiktiva Graz;8020;Graz;REIFEN;;Skoda;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 6;
+Leasing A;W04;Autohaus Fiktiva Graz;8020;Graz;SERVICE;;Skoda;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 6;
+Leasing A;W05;Glas-Blitz Demo GmbH;1110;Wien;GLAS;;alle;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 7;
+Leasing A;W06;Autohaus Musterhofer – Filiale Mödling;2340;Mödling;PICKERL;;VW, Skoda;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 3;
+Leasing A;W06;Autohaus Musterhofer – Filiale Mödling;2340;Mödling;SERVICE;;VW, Skoda;;2027-12-31;gesichert;freigaben_leasing_a.csv, Zeile 3;
+Leasing A;W09;Autoservice Dummy;8051;Graz;PICKERL;;alle;;2027-03-31;gesichert;freigaben_leasing_a.csv, Zeile 8;
+Leasing B;W01;Autohaus Musterhofer GmbH;1100;Wien;SERVICE;SRV;alle;2025-01-01;2026-10-31;gesichert;freigaben_leasing_b.csv, Zeile 6;
+Leasing B;W02;Kfz-Technik Beispielmayr;1210;Wien;keine Entsprechung;BRK;alle;2026-01-01;2027-12-31;gesichert;freigaben_leasing_b.csv, Zeile 5;
+Leasing B;W02;Kfz-Technik Beispielmayr;1210;Wien;PICKERL;57A;alle;2026-01-01;2027-12-31;gesichert;freigaben_leasing_b.csv, Zeile 3;
+Leasing B;W02;Kfz-Technik Beispielmayr;1210;Wien;SERVICE;SRV;alle;2026-01-01;2027-12-31;gesichert;freigaben_leasing_b.csv, Zeile 2;
+Leasing B;W03;Reifen Testner OG;1230;Wien;REIFEN;TYR;alle;2026-03-01;;vermutet;freigaben_leasing_b.csv, Zeile 7;Kein Ablaufdatum angegeben, als unbefristet angenommen.
+Leasing B;W04;Autohaus Fiktiva Graz;8020;Graz;SERVICE;SRV;alle;2026-01-01;2027-12-31;gesichert;freigaben_leasing_b.csv, Zeile 11;
+Leasing B;W05;Glas-Blitz Demo GmbH;1110;Wien;GLAS;GLS;alle;2026-01-01;2027-12-31;gesichert;freigaben_leasing_b.csv, Zeile 12;
+Leasing B;W06;Autohaus Musterhofer – Filiale Mödling;2340;Mödling;SERVICE;SRV;alle;2027-01-01;2027-12-31;gesichert;freigaben_leasing_b.csv, Zeile 13;
+Leasing B;W07;Werkstatt Platzhalter KG;4020;Linz;PICKERL;57A;alle;2026-01-01;2027-06-30;gesichert;freigaben_leasing_b.csv, Zeile 10;
+Leasing B;W07;Werkstatt Platzhalter KG;4020;Linz;REIFEN;TYR;alle;2026-01-01;2027-06-30;gesichert;freigaben_leasing_b.csv, Zeile 9;
+Leasing B;W07;Werkstatt Platzhalter KG;4020;Linz;SERVICE;SRV;alle;2026-01-01;2027-06-30;gesichert;freigaben_leasing_b.csv, Zeile 8;
+Leasing C;W01;Autohaus Musterhofer GmbH;1100;Wien;PICKERL;;alle;2026-03-12;;vermutet;freigaben_leasing_c_mail.txt: „Autohaus Musterhofer (Wien 10 und Mödling): alle Wartungsarbeiten inkl. Pickerl.“;Mail nennt kein Ablaufdatum, Stand 03/2026.
+Leasing C;W01;Autohaus Musterhofer GmbH;1100;Wien;SERVICE;;alle;2026-03-12;;vermutet;freigaben_leasing_c_mail.txt: „Autohaus Musterhofer (Wien 10 und Mödling): alle Wartungsarbeiten inkl. Pickerl.“;Mail nennt kein Ablaufdatum, Stand 03/2026.
+Leasing C;W03;Reifen Testner OG;1230;Wien;REIFEN;;alle;2026-03-12;;vermutet;freigaben_leasing_c_mail.txt: „Reifenpartner: Testner, Wien 23“;Mail nennt kein Ablaufdatum, Stand 03/2026.
+Leasing C;W04;Autohaus Fiktiva Graz;8020;Graz;PICKERL;;alle;2026-03-12;;vermutet;freigaben_leasing_c_mail.txt: „Fiktiva in Graz: nur Pickerl und Service, Marke egal“;Mail nennt kein Ablaufdatum, Stand 03/2026.
+Leasing C;W04;Autohaus Fiktiva Graz;8020;Graz;SERVICE;;alle;2026-03-12;;vermutet;freigaben_leasing_c_mail.txt: „Fiktiva in Graz: nur Pickerl und Service, Marke egal“;Mail nennt kein Ablaufdatum, Stand 03/2026.
+Leasing C;W06;Autohaus Musterhofer – Filiale Mödling;2340;Mödling;PICKERL;;alle;2026-03-12;;vermutet;freigaben_leasing_c_mail.txt: „Autohaus Musterhofer (Wien 10 und Mödling): alle Wartungsarbeiten inkl. Pickerl.“;Mail nennt kein Ablaufdatum, Stand 03/2026.
+Leasing C;W06;Autohaus Musterhofer – Filiale Mödling;2340;Mödling;SERVICE;;alle;2026-03-12;;vermutet;freigaben_leasing_c_mail.txt: „Autohaus Musterhofer (Wien 10 und Mödling): alle Wartungsarbeiten inkl. Pickerl.“;Mail nennt kein Ablaufdatum, Stand 03/2026.
+Leasing C;W07;Werkstatt Platzhalter KG;4020;Linz;PICKERL;;alle;2026-03-12;2026-12-31;vermutet;freigaben_leasing_c_mail.txt: „Platzhalter in Linz: bis Jahresende 2026, danach in Prüfung“;Die Mail nennt für Platzhalter keine Leistungen. Angenommen: Service und Pickerl, da Reifen nur über Testner laufen.
+Leasing C;W07;Werkstatt Platzhalter KG;4020;Linz;SERVICE;;alle;2026-03-12;2026-12-31;vermutet;freigaben_leasing_c_mail.txt: „Platzhalter in Linz: bis Jahresende 2026, danach in Prüfung“;Die Mail nennt für Platzhalter keine Leistungen. Angenommen: Service und Pickerl, da Reifen nur über Testner laufen.

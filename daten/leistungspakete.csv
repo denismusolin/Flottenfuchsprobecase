@@ -1,0 +1,10 @@
+leasinggeber;paket_code;paket_name;enthaltene_leistungen_laut_leasinggeber;stand
+Leasing A;A-FS;Full Service;Wartung und Verschleiß, Reifen inkl. Einlagerung, §57a, Glas, Ersatzwagen;01/2026
+Leasing A;A-WOR;Wartung ohne Reifen;Wartung und Verschleiß, §57a;01/2026
+Leasing A;A-BASIS;Basis;keine Serviceleistungen;01/2026
+Leasing B;B-ALLIN;All-in;SRV, TYR, 57A, GLS, REPL;2026-02
+Leasing B;B-MAINT;Maintenance;SRV, 57A;2026-02
+Leasing B;B-NONE;Finance only;-;2026-02
+Leasing C;;Classic;ohne Dienstleistungen;
+Leasing C;;Komfort;Service & Wartung lt. Herstellervorgaben (Pickerl: siehe AGB);
+Leasing C;;Komfort Plus;wie Komfort, zusätzlich Saisonreifenwechsel und Glasreparatur;

@@ -1,0 +1,41 @@
+﻿vertrag;leasinggeber;vertragsart;kennzeichen;paket;serviceart;laut_paket;laut_einzelangabe;enthalten;sicherheit;begruendung
+LA-2024-0117;Leasing A;Restwertleasing;W-TEST1A;A-FS;ERSATZWAGEN;ja;ja;ja;gesichert;Paket A-FS und Einzelangabe stimmen überein: ja.
+LA-2024-0117;Leasing A;Restwertleasing;W-TEST1A;A-FS;GLAS;ja;ja;ja;gesichert;Paket A-FS und Einzelangabe stimmen überein: ja.
+LA-2024-0117;Leasing A;Restwertleasing;W-TEST1A;A-FS;PICKERL;ja;ja;ja;gesichert;Paket A-FS und Einzelangabe stimmen überein: ja.
+LA-2024-0117;Leasing A;Restwertleasing;W-TEST1A;A-FS;REIFEN;ja;ja;ja;gesichert;Paket A-FS und Einzelangabe stimmen überein: ja.
+LA-2024-0117;Leasing A;Restwertleasing;W-TEST1A;A-FS;SERVICE;ja;ja;ja;gesichert;Paket A-FS und Einzelangabe stimmen überein: ja.
+LA-2024-0190;Leasing A;Restwertleasing;MD-TEST6F;;ERSATZWAGEN;;;unklar;fehlt;Der Vertrag macht dazu keine Angabe.
+LA-2024-0190;Leasing A;Restwertleasing;MD-TEST6F;;GLAS;;;unklar;fehlt;Der Vertrag macht dazu keine Angabe.
+LA-2024-0190;Leasing A;Restwertleasing;MD-TEST6F;;PICKERL;;ja;ja;gesichert;Im Vertrag einzeln angegeben: ja.
+LA-2024-0190;Leasing A;Restwertleasing;MD-TEST6F;;REIFEN;;nein;nein;gesichert;Im Vertrag einzeln angegeben: nein.
+LA-2024-0190;Leasing A;Restwertleasing;MD-TEST6F;;SERVICE;;ja;ja;gesichert;Im Vertrag einzeln angegeben: ja.
+LA-2025-0033;Leasing A;Operating Leasing;G-TEST3C;A-WOR;ERSATZWAGEN;nein;;nein;gesichert;Laut Paket A-WOR: nein.
+LA-2025-0033;Leasing A;Operating Leasing;G-TEST3C;A-WOR;GLAS;nein;;nein;gesichert;Laut Paket A-WOR: nein.
+LA-2025-0033;Leasing A;Operating Leasing;G-TEST3C;A-WOR;PICKERL;ja;;ja;gesichert;Laut Paket A-WOR: ja.
+LA-2025-0033;Leasing A;Operating Leasing;G-TEST3C;A-WOR;REIFEN;nein;;nein;gesichert;Laut Paket A-WOR: nein.
+LA-2025-0033;Leasing A;Operating Leasing;G-TEST3C;A-WOR;SERVICE;ja;;ja;gesichert;Laut Paket A-WOR: ja.
+LB-88812;Leasing B;Operating Leasing;W-TEST2B;B-ALLIN;ERSATZWAGEN;ja;ja;ja;gesichert;Paket B-ALLIN und Einzelangabe stimmen überein: ja.
+LB-88812;Leasing B;Operating Leasing;W-TEST2B;B-ALLIN;GLAS;ja;ja;ja;gesichert;Paket B-ALLIN und Einzelangabe stimmen überein: ja.
+LB-88812;Leasing B;Operating Leasing;W-TEST2B;B-ALLIN;PICKERL;ja;ja;ja;gesichert;Paket B-ALLIN und Einzelangabe stimmen überein: ja.
+LB-88812;Leasing B;Operating Leasing;W-TEST2B;B-ALLIN;REIFEN;ja;nein;unklar;fehlt;Widerspruch: Paket B-ALLIN sagt „ja“, die Einzelangabe im Vertrag sagt „nein“.
+LB-88812;Leasing B;Operating Leasing;W-TEST2B;B-ALLIN;SERVICE;ja;ja;ja;gesichert;Paket B-ALLIN und Einzelangabe stimmen überein: ja.
+LB-90211;Leasing B;Restwertleasing;L-TEST4D;B-MAINT;ERSATZWAGEN;nein;nein;nein;gesichert;Paket B-MAINT und Einzelangabe stimmen überein: nein.
+LB-90211;Leasing B;Restwertleasing;L-TEST4D;B-MAINT;GLAS;nein;nein;nein;gesichert;Paket B-MAINT und Einzelangabe stimmen überein: nein.
+LB-90211;Leasing B;Restwertleasing;L-TEST4D;B-MAINT;PICKERL;ja;ja;ja;gesichert;Paket B-MAINT und Einzelangabe stimmen überein: ja.
+LB-90211;Leasing B;Restwertleasing;L-TEST4D;B-MAINT;REIFEN;nein;nein;nein;gesichert;Paket B-MAINT und Einzelangabe stimmen überein: nein.
+LB-90211;Leasing B;Restwertleasing;L-TEST4D;B-MAINT;SERVICE;ja;ja;ja;gesichert;Paket B-MAINT und Einzelangabe stimmen überein: ja.
+LB-90377;Leasing B;Finanzierungsleasing;G-TEST8H;B-NONE;ERSATZWAGEN;nein;nein;nein;gesichert;Paket B-NONE und Einzelangabe stimmen überein: nein.
+LB-90377;Leasing B;Finanzierungsleasing;G-TEST8H;B-NONE;GLAS;nein;nein;nein;gesichert;Paket B-NONE und Einzelangabe stimmen überein: nein.
+LB-90377;Leasing B;Finanzierungsleasing;G-TEST8H;B-NONE;PICKERL;nein;nein;nein;gesichert;Paket B-NONE und Einzelangabe stimmen überein: nein.
+LB-90377;Leasing B;Finanzierungsleasing;G-TEST8H;B-NONE;REIFEN;nein;nein;nein;gesichert;Paket B-NONE und Einzelangabe stimmen überein: nein.
+LB-90377;Leasing B;Finanzierungsleasing;G-TEST8H;B-NONE;SERVICE;nein;ja;unklar;fehlt;Widerspruch: Paket B-NONE sagt „nein“, die Einzelangabe im Vertrag sagt „ja“.
+LC-4471;Leasing C;Operating Leasing;W-TEST5E;Komfort Plus;ERSATZWAGEN;nein;;nein;gesichert;Laut Paket Komfort Plus: nein.
+LC-4471;Leasing C;Operating Leasing;W-TEST5E;Komfort Plus;GLAS;ja;;ja;gesichert;Laut Paket Komfort Plus: ja.
+LC-4471;Leasing C;Operating Leasing;W-TEST5E;Komfort Plus;PICKERL;unklar;;unklar;fehlt;Paket Komfort Plus: Paket verweist auf die AGB, die uns nicht vorliegen.
+LC-4471;Leasing C;Operating Leasing;W-TEST5E;Komfort Plus;REIFEN;ja;;ja;gesichert;Laut Paket Komfort Plus: ja.
+LC-4471;Leasing C;Operating Leasing;W-TEST5E;Komfort Plus;SERVICE;ja;;ja;gesichert;Laut Paket Komfort Plus: ja.
+LC-4502;Leasing C;Operating Leasing;L-TEST10J;;ERSATZWAGEN;;;unklar;fehlt;Der Vertrag macht dazu keine Angabe.
+LC-4502;Leasing C;Operating Leasing;L-TEST10J;;GLAS;;;unklar;fehlt;Der Vertrag macht dazu keine Angabe.
+LC-4502;Leasing C;Operating Leasing;L-TEST10J;;PICKERL;;;unklar;fehlt;Der Vertrag macht dazu keine Angabe.
+LC-4502;Leasing C;Operating Leasing;L-TEST10J;;REIFEN;;;unklar;fehlt;Der Vertrag macht dazu keine Angabe.
+LC-4502;Leasing C;Operating Leasing;L-TEST10J;;SERVICE;;;unklar;fehlt;Der Vertrag macht dazu keine Angabe.

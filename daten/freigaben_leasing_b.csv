@@ -1,0 +1,13 @@
+partner_id,partner_name,zip,city,service_code,valid_from,valid_to
+B-1001,Beispielmayr KFZ-Technik e.U.,1210,Vienna,SRV,2026-01-01,2027-12-31
+B-1001,Beispielmayr KFZ-Technik e.U.,1210,Vienna,57A,2026-01-01,2027-12-31
+B-1001,Beispielmayr KFZ-Technik e.U.,1210,Vienna,57A,2026-01-01,2027-12-31
+B-1001,Beispielmayr KFZ-Technik e.U.,1210,Vienna,BRK,2026-01-01,2027-12-31
+B-1002,Autohaus Musterhofer GmbH,1100,Vienna,SRV,2025-01-01,2026-10-31
+B-1003,Reifen Testner OG,1230,Vienna,TYR,2026-03-01,
+B-1004,Werkstatt Platzhalter KG,4020,Linz,SRV,2026-01-01,2027-06-30
+B-1004,Werkstatt Platzhalter KG,4020,Linz,TYR,2026-01-01,2027-06-30
+B-1004,Werkstatt Platzhalter KG,4020,Linz,57A,2026-01-01,2027-06-30
+B-1005,Auto Fiktiva GmbH,8020,Graz,SRV,2026-01-01,31.12.2027
+B-1006,Glasblitz Demo,1110,Vienna,GLS,2026-01-01,2027-12-31
+B-1007,Musterhofer Moedling,2340,Moedling,SRV,2027-01-01,2027-12-31

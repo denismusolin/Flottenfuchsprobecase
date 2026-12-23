@@ -1,0 +1,74 @@
+[
+ {
+  "anfrage_id": "R1",
+  "zeitpunkt": "2026-11-30T08:12:00+01:00",
+  "fahrzeug": "W-TEST1A",
+  "serviceart": "SERVICE",
+  "ausgeloest_von": "K10",
+  "notiz": "Gerne gleich mit Pickerl, wenn möglich."
+ },
+ {
+  "anfrage_id": "R2",
+  "zeitpunkt": "2026-11-30T08:15:00+01:00",
+  "fahrzeug": "W-TEST2B",
+  "serviceart": "SERVICE",
+  "ausgeloest_von": "K07",
+  "notiz": ""
+ },
+ {
+  "anfrage_id": "R3",
+  "zeitpunkt": "2026-11-30T09:02:00+01:00",
+  "fahrzeug": "G-TEST3C",
+  "serviceart": "PICKERL",
+  "ausgeloest_von": "K05",
+  "notiz": "Poolfahrzeug, bitte vormittags."
+ },
+ {
+  "anfrage_id": "R4",
+  "zeitpunkt": "2026-11-30T09:40:00+01:00",
+  "fahrzeug": "L-TEST4D",
+  "serviceart": "REIFEN",
+  "ausgeloest_von": "K06",
+  "notiz": "Sind noch Sommerreifen drauf, die Winterreifen sind glaub ich in der Werkstatt."
+ },
+ {
+  "anfrage_id": "R5",
+  "zeitpunkt": "2026-11-30T10:05:00+01:00",
+  "fahrzeug": "G-TEST8H",
+  "serviceart": "SERVICE",
+  "ausgeloest_von": "K05",
+  "notiz": "Bremsen quietschen."
+ },
+ {
+  "anfrage_id": "R6",
+  "zeitpunkt": "2026-11-30T10:30:00+01:00",
+  "fahrzeug": "W-TEST5E",
+  "serviceart": "GLAS",
+  "ausgeloest_von": "K10",
+  "notiz": "Steinschlag Fahrerseite, ca. 1 cm."
+ },
+ {
+  "anfrage_id": "R7",
+  "zeitpunkt": "2026-11-30T11:00:00+01:00",
+  "fahrzeug": "MD-TEST6F",
+  "serviceart": "SERVICE",
+  "ausgeloest_von": "K04",
+  "notiz": "Brauche für den Tag ein Ersatzauto."
+ },
+ {
+  "anfrage_id": "R8",
+  "zeitpunkt": "2026-11-30T11:20:00+01:00",
+  "fahrzeug": "L-TEST10J",
+  "serviceart": "SERVICE",
+  "ausgeloest_von": "K11",
+  "notiz": "Lieber im Februar, Jänner ist eng."
+ },
+ {
+  "anfrage_id": "R9",
+  "zeitpunkt": "2026-11-30T11:45:00+01:00",
+  "fahrzeug": "W-TEST7G",
+  "serviceart": "SERVICE",
+  "ausgeloest_von": "K07",
+  "notiz": "Dringend, Service ist eigentlich schon fällig."
+ }
+]

@@ -1,0 +1,12 @@
+Von: service@musterhofer.example.com
+An: service@flottenfuchs.example.com
+Datum: 02.12.2026 14:21
+Betreff: AW: Servicetermin W-TEST1A – Bitte um Terminabstimmung
+
+Guten Tag,
+
+Termin mit Frau Beispiel fixiert: Dienstag, 15.12.2026, 07:30 Uhr.
+Service und Pickerl werden gemeinsam erledigt, Fahrzeug ist voraussichtlich ab 16:00 abholbereit.
+
+Mit freundlichen Grüßen
+Serviceannahme Autohaus Musterhofer

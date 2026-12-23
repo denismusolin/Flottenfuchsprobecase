@@ -1,0 +1,5 @@
+code;bezeichnung;beschreibung
+SERVICE;Service/Inspektion;Wartung laut Herstellervorgabe (Intervall nach km oder Zeit)
+PICKERL;§57a-Begutachtung;Wiederkehrende Begutachtung ("Pickerl")
+REIFEN;Reifenwechsel;Saisonaler Wechsel, ggf. inkl. Einlagerung
+GLAS;Glasreparatur;Steinschlag/Scheibentausch

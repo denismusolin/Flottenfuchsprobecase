@@ -1,0 +1,9 @@
+vertrag_nr;leasinggeber;kennzeichen;vertragsart;leistungspaket;inkl_service;inkl_reifen;inkl_pickerl;inkl_glas;inkl_ersatzwagen;laufzeit_bis;notiz
+LA-2024-0117;Leasing A;W-TEST1A;Restwertleasing;A-FS;ja;ja;ja;ja;ja;31.08.2028;
+LB-88812;Leasing B;W-TEST2B;Operating Leasing;B-ALLIN;ja;nein;ja;ja;ja;30.04.2027;
+LA-2025-0033;Leasing A;G-TEST3C;Operating Leasing;Wartung ohne Reifen;;;;;;31.01.2029;Paket nur als Name im Vertrag
+LB-90211;Leasing B;L-TEST4D;Restwertleasing;B-MAINT;ja;nein;ja;nein;nein;30.09.2027;
+LC-4471;Leasing C;W-TEST5E;Operating Leasing;Komfort Plus;;;;;;31.12.2027;
+LA-2024-0190;Leasing A;MD-TEST6F;Restwertleasing;;ja;nein;ja;;;28.02.2028;Leistungen einzeln im Vertrag aufgelistet, kein Paket
+LB-90377;Leasing B;G-TEST8H;Finanzierungsleasing;B-NONE;ja;nein;nein;nein;nein;31.05.2029;
+LC-4502;Leasing C;L-TEST10J;Operating Leasing;;;;;;;31.03.2029;"Kunde: ""irgendwas mit Service dabei"""
