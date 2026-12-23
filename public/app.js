@@ -1,4 +1,6 @@
 // Oberfläche ohne Framework: Zustand holen, HTML erzeugen, Klicks über data-aktion verteilen.
+import { fuehreAus, holeStand } from './api.js';
+
 const STATUS = {
   neu: ['Neu', 'grau'], entwurf: ['Entwurf prüfen', 'blau'], klaerung: ['Klärung nötig', 'rot'], sonderweg: ['Hotline', 'gelb'],
   angefragt: ['Angefragt', 'blau'], termin_vorlaeufig: ['Termin vorläufig', 'gelb'], termin_bestaetigt: ['Termin bestätigt', 'gruen'],
@@ -223,9 +225,8 @@ const FERTIG = { termin: 'Termin eingetragen.', freigeben: 'Freigegeben. Der Pro
 
 async function sende(aktion, daten) {
   try {
-    const r = await fetch(`/api/${aktion}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(daten) });
-    const j = await r.json();
-    if (!r.ok) return melde(j.fehler, true);
+    const j = await fuehreAus(aktion, daten);
+    if (j.fehler) return melde(j.fehler, true);
     stand = j.stand;
     if (aktion === 'buchen') location.hash = `anfragen/${j.ergebnis}`;
     zeichne();
@@ -250,5 +251,5 @@ document.addEventListener('change', e => {
 });
 addEventListener('hashchange', () => { zeichne(); scrollTo(0, 0); });
 
-try { stand = await (await fetch('/api/stand')).json(); zeichne(); }
+try { stand = await holeStand(); zeichne(); }
 catch { inhalt.textContent = 'Server nicht erreichbar. Läuft „npm start“?'; }

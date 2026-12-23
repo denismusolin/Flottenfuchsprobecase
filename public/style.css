@@ -26,6 +26,7 @@ main:focus { outline: none; }
 .zahl { font-size: .8125rem; font-variant-numeric: tabular-nums; color: var(--neben); }
 #uhr { margin: 0 0 0 auto; font-size: .875rem; color: var(--neben); }
 
+.demo { max-width: none; margin: 0; padding: .5rem 1.5rem; font-size: .875rem; background: var(--gelb-hell); }
 .geteilt { display: grid; grid-template-columns: 19rem minmax(0, 1fr); align-items: start; }
 .liste { padding: 1rem; border-right: 1px solid var(--linie); min-height: calc(100vh - 3.5rem); }
 .liste ul { list-style: none; margin: 1rem 0 0; padding: 0; }

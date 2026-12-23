@@ -6,7 +6,13 @@ Ein Klick auf „Servicetermin buchen“ prüft: Ist die Leistung im Vertrag? We
 
 ![Anfrage mit Entscheidungsweg](docs/bild.png)
 
-## Starten
+## Ausprobieren
+
+**Demo im Browser: https://denismusolin.github.io/Flottenfuchsprobecase/**
+
+Die Demo braucht keinen Server. Regeln und Datenbank laufen im Browser, jeder Besuch hat eigene Daten.
+
+## Lokal starten
 
 Node.js ab 22.18, sonst nichts:
 
@@ -46,6 +52,7 @@ src/ablauf.ts       Aufgaben, Termine, Erinnerungen
 src/dienst.ts       alles, was ein Mensch auslösen kann
 src/server.ts       HTTP-API
 public/             Oberfläche
+src/demo/           baut die Browser-Demo nach docs/ (npm run demo)
 ```
 
 ## Wenn ein Leasinggeber eine neue Freigabeliste schickt

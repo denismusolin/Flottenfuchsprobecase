@@ -12,11 +12,15 @@
     "dev": "node --watch --disable-warning=ExperimentalWarning src/server.ts",
     "bericht": "node --disable-warning=ExperimentalWarning src/bericht.ts",
     "freigaben:vergleich": "node --disable-warning=ExperimentalWarning src/import/vergleich.ts",
+    "demo": "node --disable-warning=ExperimentalWarning src/demo/bauen.ts",
     "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.ts\"",
     "typecheck": "tsc"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
+    "@types/sql.js": "^1.16.1",
+    "esbuild": "^0.28.2",
+    "sql.js": "^1.17.0",
     "typescript": "^5.9.0"
   }
 }

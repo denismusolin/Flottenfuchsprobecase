@@ -1,7 +1,9 @@
 import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
 import type { AddressInfo } from 'node:net';
+import { readFileSync } from 'node:fs';
 import { erzeugeServer } from '../src/server.ts';
+import { demoDateien } from '../src/demo/bauen.ts';
 
 const server = erzeugeServer(':memory:');
 await new Promise<void>(r => { server.listen(0, '127.0.0.1', r); });
@@ -33,4 +35,8 @@ test('Falsche Eingaben geben eine verständliche Meldung, keinen Absturz', async
   assert.equal((await post('buchen', [])).status, 400);
   assert.equal((await post('toString', {})).status, 404);
   assert.equal((await fetch(`${basis}/api/alle`, { method: 'POST', body: '{}' })).status, 415);
+});
+
+test('Browser-Demo in docs/ ist aktuell (sonst: npm run demo)', async () => {
+  for (const [pfad, inhalt] of await demoDateien()) assert.ok(readFileSync(new URL(`../${pfad}`, import.meta.url)).equals(Buffer.from(inhalt)), pfad);
 });

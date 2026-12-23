@@ -64,6 +64,7 @@ Bei unklarer Abrechnung geht die Anfrage trotzdem hinaus, wenn die Werkstatt fes
 
 - Kein echter Mailversand und Mailempfang. Erinnerungen werden geplant, aber nicht verschickt.
 - Keine Anmeldung und keine Rollen. Der Server ist deshalb nur lokal erreichbar.
+- Die öffentliche Demo läuft allein im Browser. Zwei Personen sehen dort nicht denselben Stand, und mit dem Schließen des Tabs sind Änderungen weg.
 - Antworten und Notizen werden mit festen Mustern gelesen. Getestet sind die zehn Beispiele und einige Varianten. Unbekannte Formulierungen landen meist bei einem Menschen, einzelne können aber falsch verstanden werden.
 - Die Region ist eine Liste von Postleitzahlen, keine Entfernung.
 - Feiertage sind bis Ende 2027 hinterlegt.
