@@ -119,7 +119,7 @@ function verarbeiteAbschnitt(db: Db, nachrichtId: number, m: Mail, a: Abschnitt,
     if (!t.uhrzeit) maengel.push('Uhrzeit fehlt');
     if (z.genanntesKennzeichen) maengel.push(`Kennzeichen „${z.genanntesKennzeichen}“ statt ${f.kennzeichen}`);
     if (t.widerspruch) maengel.push(t.widerspruch);
-    if (!a.verschiebung && vorher && vorher.datum !== t.datum) maengel.push(`anderes Datum als bisher (${anzeigen(vorher.datum)}), aber keine Verschiebung angekündigt`);
+    if (!a.verschiebung && !offen(db, id, 'absage') && vorher && vorher.datum !== t.datum) maengel.push(`anderes Datum als bisher (${anzeigen(vorher.datum)}), aber keine Verschiebung angekündigt`);
     speichereTermin(db, id, t.datum, t.uhrzeit, nachrichtId, terminhinweise(db, f, anfrage.serviceart, e.abrechnung.art === 'Leasing', anfrage.werkstatt_id!, t.datum));
     if (maengel.length) {
       aufgabe(db, id, { schluessel: 'rueckfrage_werkstatt', mit: absender.name, titel: 'Termindaten bei der Werkstatt klären', text: `${maengel.join('. ')}.`, faellig: plusWerktage(tag, 1), blockiert: 'bestaetigung' });
@@ -132,6 +132,7 @@ function verarbeiteAbschnitt(db: Db, nachrichtId: number, m: Mail, a: Abschnitt,
     } else {
       schliesse(db, id, 'rueckfrage_werkstatt', `Vollständige Angaben von ${absender.name}`);
       schliesse(db, id, 'nachfassen', `Antwort von ${absender.name}`);
+      schliesse(db, id, 'absage', `Neuer Termin von ${absender.name}`);
       // Eine beantwortete Rückfrage braucht ihren Entwurf nicht mehr.
       db.los("DELETE FROM nachricht WHERE anfrage_id = ? AND art = 'Rückfrage Werkstatt' AND status = 'entwurf'", id);
       klasse = a.verschiebung ? 'Verschiebung' : 'Bestätigung';

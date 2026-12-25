@@ -37,6 +37,7 @@ Bei unklarer Abrechnung geht die Anfrage trotzdem hinaus, wenn die Werkstatt fes
 - Zuordnung über Kennzeichen, Absender, Ansprechperson, Modell und bisherigen Termin. Ohne exaktes Kennzeichen braucht es mindestens zwei Hinweise und klaren Abstand zur nächsten Anfrage. Sonst ordnet ein Mensch zu.
 - Mehrdeutig („Donnerstag um 9“): kein Termin, Rückfrage mit beiden möglichen Daten.
 - Verschiebung: Der neue Termin ersetzt den alten samt Erinnerungen.
+- Absage: Der bisherige Termin gilt nicht mehr als bestätigt. Nennt die Werkstatt später Datum und Uhrzeit, ist die Absage erledigt.
 - Falsche Person (Hans Demo, private Adresse): zählt nicht als Bestätigung. Wir rufen an und antworten nicht an die private Adresse.
 
 **Erinnerungen**

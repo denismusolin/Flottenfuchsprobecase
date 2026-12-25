@@ -111,3 +111,26 @@ test('Absage oder „geht nicht“ gilt nicht als Bestätigung', () => {
   neueMail(db, { von: 'service@musterhofer.example.com', betreff: 'AW: W-TEST1A', text: 'Der 15.12.2026 um 08:00 Uhr geht leider nicht, wir sind ausgebucht.' });
   assert.notEqual(anfrage(db, 'R1').termin?.status, 'bestaetigt');
 });
+
+test('Neuer Termin nach einer Absage: Absage erledigt, Termin bestätigt', () => {
+  for (const neu of ['Neuer Termin: 17.12.2026, 09:00 Uhr.', 'Es geht doch: 15.12.2026, 08:00 Uhr.']) {
+    const db = frisch();
+    const mail = (text: string) => neueMail(db, { von: 'service@musterhofer.example.com', betreff: 'AW: W-TEST1A', text });
+    mail('Termin am 15.12.2026 um 08:00 Uhr.');
+    mail('Wir müssen den Termin am 15.12. leider absagen.');
+    assert.ok(offene(db, 'R1').includes('absage'));
+    mail(neu);
+    assert.deepEqual(offene(db, 'R1'), [], neu);
+    assert.equal(anfrage(db, 'R1').termin?.status, 'bestaetigt', neu);
+  }
+});
+
+test('Nach einer Absage reicht ein Datum ohne Uhrzeit nicht', () => {
+  const db = frisch();
+  const mail = (text: string) => neueMail(db, { von: 'service@musterhofer.example.com', betreff: 'AW: W-TEST1A', text });
+  mail('Den Termin müssen wir leider absagen.');
+  mail('Neuer Termin am 17.12.2026.');
+  assert.equal(anfrage(db, 'R1').termin?.status, 'vorlaeufig');
+  mail('Uhrzeit für den 17.12.2026: 09:00 Uhr.');
+  assert.equal(anfrage(db, 'R1').termin?.status, 'bestaetigt');
+});
